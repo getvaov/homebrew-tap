@@ -1,7 +1,7 @@
 # Şablon: scripts/release.sh sürüm ve sha256 alanlarını doldurup getvaov/homebrew-tap Casks/otonaut.rb olarak yazar.
 cask "otonaut" do
-  version "0.8.6"
-  sha256 "2cf24958ea23462337a4de0dffcced7f0a6cbb74ede1e1c4dccbb72ccdf1c760"
+  version "0.8.7"
+  sha256 "9457e0333452d3f18cc15574b7fe760e4b6df121600de58447544c135daf22ca"
 
   url "https://github.com/getvaov/otonaut-releases/releases/download/v#{version}/Otonaut_#{version}_aarch64.dmg"
   name "Otonaut"
